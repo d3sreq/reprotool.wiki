@@ -14,7 +14,8 @@ Main parts are:
   - `IStatus` - Wrapped information (message, exception) with severity.
   - `StatusManager` - Class accepting statuses and hints how to handle them. In the example below the status is passed with flag `StatusManager.BLOCK | StatusManager.LOG` thus it will be logged to the file (and showed in the *Problems view*) and modal dialog will be shown to the user.
 
-Example (from [```
+Example (from ProjectWizard.java)
+```java
 IStatus status = new Status(IStatus.ERROR, Activator.PLUGIN_ID, "Error during project initialization", exception);
 StatusManager.getManager().handle(status, StatusManager.BLOCK | StatusManager.LOG);
 ```
@@ -44,7 +45,7 @@ Project `reprotool.ide` has associated code-formatting settings to unify formatt
 
 To prevent eclipse from formatting your code, surround the code with `@formatter` tags like this (this should be rather rare):
 
-```
+```java
 //@formatter:off
 MyClass.method()
   .anotherMethod()
@@ -65,7 +66,10 @@ Externalized strings are placed by EMF code generator into into plugin.propertie
 
 ## To externalize strings from java source files:
 
- 1. Open `META-INF/MANIFEST.MF` file and add `"Bundle-Localization: plugin"` line. [[https://github.com/d3sreq/reprotool/wiki/img/string-externalization/add-line-to-manifest.PNG]]
+ 1. Open `META-INF/MANIFEST.MF` file and add `"Bundle-Localization: plugin"` line. 
+
+[[https://github.com/d3sreq/reprotool/wiki/img/string-externalization/add-line-to-manifest.PNG]]
+
  1. Right click on project, select *Source* and *Externalize Strings...*
  1. In *Externalize Strings* dialog change *"Key"* of each externalized string to something meaningful.
  1. Click on *"Configure"*, change *Class name* to class containing plugin activator. [[https://github.com/d3sreq/reprotool/wiki/img/string-externalization/configure-accessor-class.PNG]]
@@ -109,7 +113,7 @@ to generate a binding and it is created manually.
 
 ## Accessing eclipse plug-in extensions from code
 
-```
+```java
   IExtensionPoint[](http://code.google.com/javadevtools/wbpro/wizards/databinding/automatic_0.html]) extPoints =
     Platform.getExtensionRegistry().getExtensionPoints("my.plugin.id");
 
