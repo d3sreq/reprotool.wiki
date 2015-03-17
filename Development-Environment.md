@@ -51,7 +51,7 @@ Eclipse after installation of required plugins updates also EMF plugins (tested 
 Steps to remove the bug:
   1. [Download maintanance build M201110311121](http://www.eclipse.org/modeling/download.php?file=/modeling/emf/emf/downloads/drops/2.7.x/M201110311121/emf-xsd-Update-M201110311121.zip) from [EMF downloads section](http://www.eclipse.org/modeling/emf/downloads/?project=emf).
   1. In Eclipse select `Help -> Install New Software ... -> Add... -> Archive...` and in opened dialog select downloaded zip archieve.
-  1. Check `EMF - Eclipse Modeling Framework Core Runtime`, finish the update and restart Eclipse. [[http://https://github.com/d3sreq/reprotool/wiki/img/emf-bugfix/emf-bugfix-install.PNG]]
+  1. Check `EMF - Eclipse Modeling Framework Core Runtime`, finish the update and restart Eclipse. [[https://github.com/d3sreq/reprotool/wiki/img/emf-bugfix/emf-bugfix-install.PNG]]
 
 ## Subclipse SVN plugin (optional)
 
