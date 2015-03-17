@@ -22,7 +22,7 @@ The whole !ReProTool meta-model consists of several sub-meta-models divided into
 
 The following picture provides an overview of the main parts of the meta-model. In the first phase, we would like to limit the number of model elements. For example, we only consider plain text files and java source files as an input for the first prototype. Future releases of the application should, however, support more formats.
 
-[[https://github.com/d3sreq/reprotool/tree/master/documentation/reprotool-model-overview.png]]
+[[https://raw.githubusercontent.com/d3sreq/reprotool/master/documentation/reprotool-model-overview.png]]
 
 
 ## The Core
