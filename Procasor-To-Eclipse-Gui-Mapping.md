@@ -13,17 +13,17 @@ Table of contents:
 
 *Use case editor* will be composed of the two main parts.  In the upper section of the editor will be tree table showing steps of the use case. Lower section will be occupied with area for editing of the step.  
 
-[[https://github.com/d3sreq/reprotool/tree/master/documentation/screens/UseCaseEditor/UseCaseEditorWithManualSentenceAnalysisView.png]]
+[[https://raw.githubusercontent.com/d3sreq/reprotool/master/documentation/screens/UseCaseEditor/UseCaseEditorWithManualSentenceAnalysisView.png]]
 
 # Sentence analysis view
 
 *Sentence analysis view* will enable user to select type of the selected use case step (action type). After the action type is selected the view will be populated with additional boxes. For example *Subject*, *Verb*, *Direct object* and *Indirect object* boxes will be added when user selects *Send* action type.
 
-[[https://github.com/d3sreq/reprotool/tree/master/documentation/screens/ManualLinguisticAnalysis/ManualSentenceAnalysisView.png]]
+[[https://raw.githubusercontent.com/d3sreq/reprotool/master/documentation/screens/ManualLinguisticAnalysis/ManualSentenceAnalysisView.png]]
 
 Text in the box will correspond to the text marked in the *Use case step editor*.
 
-[[https://github.com/d3sreq/reprotool/tree/master/documentation/screens/ManualLinguisticAnalysis/BoxDetail.png]]
+[[https://raw.githubusercontent.com/d3sreq/reprotool/master/documentation/screens/ManualLinguisticAnalysis/BoxDetail.png]]
 
 ## Future improvements
 
@@ -40,4 +40,4 @@ functionality seems to be important only for behavioral protocol generation.
 
 Therefore it should be moved into *use cases models*, which will be included in *procase plugin*. Filtering of the use cases according to model may be added to the *view menu* in *project overview*.
 
-[[https://github.com/d3sreq/reprotool/tree/master/documentation/screens/ProjectOverview/UseCasesModels.png]]
+[[https://raw.githubusercontent.com/d3sreq/reprotool/master/documentation/screens/ProjectOverview/UseCasesModels.png]]
