@@ -65,20 +65,20 @@ Externalized strings are placed by EMF code generator into into plugin.propertie
 
 ## To externalize strings from java source files:
 
- 1. Open `META-INF/MANIFEST.MF` file and add `"Bundle-Localization: plugin"` line. http://svn.codespot.com/a/eclipselabs.org/reprotool/wiki/img/string-externalization/add-line-to-manifest.PNG
+ 1. Open `META-INF/MANIFEST.MF` file and add `"Bundle-Localization: plugin"` line. [[https://github.com/d3sreq/reprotool/wiki/img/string-externalization/add-line-to-manifest.PNG]]
  1. Right click on project, select *Source* and *Externalize Strings...*
  1. In *Externalize Strings* dialog change *"Key"* of each externalized string to something meaningful.
- 1. Click on *"Configure"*, change *Class name* to class containing plugin activator. http://svn.codespot.com/a/eclipselabs.org/reprotool/wiki/img/string-externalization/configure-accessor-class.PNG
+ 1. Click on *"Configure"*, change *Class name* to class containing plugin activator. [[https://github.com/d3sreq/reprotool/wiki/img/string-externalization/configure-accessor-class.PNG]]
  1. Change *Property file name* to `plugin.properties`.
  1. Click on *"Configure"* again and change *"Substitution pattern"* to `INSTANCE.getString(${key})`.
  1. In *Externalize Strings* dialog click on *Next* and *Finish*.
  1. Move generated `plugin.properties` to plugin root folder.
- 1. Open `plugin.xml`, go to *"Build"* tab and check `"plugin.properties"` in *Binary Build*. http://svn.codespot.com/a/eclipselabs.org/reprotool/wiki/img/string-externalization/check-plugin-properties.PNG
+ 1. Open `plugin.xml`, go to *"Build"* tab and check `"plugin.properties"` in *Binary Build*. [[https://github.com/d3sreq/reprotool/wiki/img/string-externalization/check-plugin-properties.PNG]]
  1. Try to run plugin(s) with new configuration.
 
 ## To externalize strings from bundle files:
 
-Open `plugin.xml` and in *"Overview"* tab click to *"Externalize Strings Wizard"*, select strings and finish dialog. http://svn.codespot.com/a/eclipselabs.org/reprotool/wiki/img/string-externalization/externalize-bundle-strings.PNG
+Open `plugin.xml` and in *"Overview"* tab click to *"Externalize Strings Wizard"*, select strings and finish dialog. [[https://github.com/d3sreq/reprotool/wiki/img/string-externalization/externalize-bundle-strings.PNG]]
 
 # Eclipse/EMF databinding
 

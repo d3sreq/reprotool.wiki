@@ -2,4 +2,4 @@
 
 # Old poster for the SW project
 
-http://svn.codespot.com/a/eclipselabs.org/reprotool/wiki/img/swproj-poster-v1.png
+[[https://github.com/d3sreq/reprotool/wiki/img/swproj-poster-v1.png]]
